@@ -250,6 +250,7 @@ Every transformation was validated **7/7** via forward reaction prediction (`sag
 
 ### Limitations & *In Vitro* Next Steps
 * **Kinetic Stability vs. Absolute Affinity:** Unbiased explicit-solvent MD confirms conformational stability once bound, but does not measure absolute binding free energy (ΔG) or desolvation penalties. **FEP** or **MM-GBSA/PBSA** rescoring is the logical next computational step.
+* * **Strengthening `ARG578` Engagement & Metabolic Stability:** Unlike classical sulfonylurea NLRP3 inhibitors that form an electrostatic salt bridge with `ARG578`, `C10_A3_met_4_4_difluoropiperidin_1_yl` relies on a neutral polar interaction. If initial *in vitro* potency proves modest, the low baseline TPSA (`63.17 Å²`) leaves physicochemical headroom to explore weakly acidic bioisosteres or ester prodrug strategies to boost affinity without sacrificing BBB permeability, alongside microsomal stability profiling of the benzylic-like `-CH₂-` linker.
 * **Focused Analogue Series:** Rather than advancing a single isolated molecule, medicinal chemistry best practice is to synthesize **`C10_A3_met_4_4_difluoropiperidin_1_yl`** alongside **5–10 close analogues** preserving the `1,2,4-triazine` core and `-CH₂-` linker (varying the fluorinated piperidine or THP ring) to establish early SAR.
 * **Primary Experimental Assays:** Measure NLRP3-dependent **IL-1β release inhibition (IC₅₀)** in LPS/nigericin-stimulated THP-1 macrophages alongside cytotoxicity (CellTiter-Glo), kinetic aqueous solubility, and patch-clamp hERG verification.
 
