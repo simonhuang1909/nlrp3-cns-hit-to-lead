@@ -2,7 +2,7 @@
 
 An end-to-end fragment-growing and computational medicinal chemistry pipeline targeting the **NLRP3 NACHT domain allosteric pocket (PDB: `7ALV`)**. This project builds directly upon our previous *de novo* fragment-generation study ([`nlrp3-cns-generation`](https://github.com/simonhuang1909/nlrp3-cns-generation/)), which generated **10 CNS-oriented fragment candidates** — **9 of which passed PAINS and Brenk medicinal chemistry filters** (Candidate #9 excluded due to a Brenk structural alert).
 
-Starting from these 9 clean fragment seeds, this workflow performs 3D anchoring and exit-vector auditing, fragment growing, docking, physicochemical/ADMET prioritization, retrosynthetic screening, triplicate explicit-solvent molecular dynamics (150 ns cumulative), and literature-anchored synthetic route validation. It culminates in **`C10_A3_met_4_4_difluoropiperidin_1_yl`** — an `(R)`-configured 3,5,6-trisubstituted **1,2,4-triazine** derived from **Candidate #10** — exhibiting high drug-likeness (`QED = 0.887`), persistent **`ARG578`** engagement (`99.5 ± 0.8%` H-bond occupancy across 3 × 50 ns MD; ligand RMSD `2.01 ± 0.23 Å`), and a convergent, 100% regioselective 4-step synthesis route validated against USPTO patent precedents.
+Starting from these 9 clean fragment seeds, this workflow performs 3D anchoring and exit-vector auditing, fragment growing, physicochemical/ADMET prioritization, docking, retrosynthetic screening, triplicate explicit-solvent molecular dynamics (150 ns cumulative), and literature-anchored synthetic route validation. It culminates in **`C10_A3_met_4_4_difluoropiperidin_1_yl`** — an `(R)`-configured 3,5,6-trisubstituted **1,2,4-triazine** derived from **Candidate #10** — exhibiting high drug-likeness (`QED = 0.887`), persistent **`ARG578`** engagement (`99.5 ± 0.8%` H-bond occupancy across 3 × 50 ns MD; ligand RMSD `2.01 ± 0.23 Å`), and a convergent, 100% regioselective 4-step synthesis route validated against USPTO patent precedents.
 
 ---
 
@@ -291,6 +291,7 @@ Large binary MD trajectories (`*.dcd`, `*.chk`, `system.xml`), downloadable publ
 ```text
 ├── README.md
 ├── requirements.txt
+├── LICENCE
 ├── src/
 │   ├── bbb_oracle.py                       # Pre-trained GNN BBB permeability oracle wrapper
 │   ├── phase0_dock_seeds.py                # AutoDock Vina seed redocking (7ALV)
@@ -303,10 +304,14 @@ Large binary MD trajectories (`*.dcd`, `*.chk`, `system.xml`), downloadable publ
 │   └── phase4_retrosynthesis.py            # AiZynthFinder USPTO + ZINC screening (3 leads)
 ├── notebooks/
 │   └── phase5_openmm_md.ipynb              # OpenMM explicit-solvent MD (20 ns + 3 × 50 ns)
+├── checkpoints/
+│   ├── admet_oracles.joblib
+│   ├── bbb_gnn.pt
+│   └── bbb_scaler.joblib
 ├── figures/
 │   └── synthesis_route_C10_A3_met.jpg      # Redesigned convergent synthesis tree
 ├── data/
-│   ├── seeds/                              # Parent seed fragments & redocking scores
+│   ├── seeds/top10_candidates.csv          # Parent seed fragments & redocking scores
 │   ├── phase0_audit/phase0_interactions.csv
 │   ├── phase1_grown/grown_candidates.csv
 │   ├── phase2_filtered/                    # all_scored_phase2.csv & filtered_candidates.csv
@@ -340,14 +345,10 @@ cd nlrp3-cns-hit-to-lead
 conda create -n nlrp3 python=3.12 openbabel vina -c conda-forge -y
 conda activate nlrp3
 pip install -r requirements.txt
-
-# Install OpenBabel CLI (example via Conda or apt)
-# conda install -c conda-forge openbabel
-# sudo apt-get install openbabel
 ```
 
 #### 2. Prerequisites & External Data
-* **From [`nlrp3-cns-generation`](https://github.com/simonhuang1909/nlrp3-cns-generation/):** Ensure `data/seeds/top10_candidates.csv` and the pre-trained checkpoints (`checkpoints/bbb_gnn.pt`, `checkpoints/bbb_scaler.joblib`, `checkpoints/admet_oracles.joblib`) are in place.
+* **From [`nlrp3-cns-generation`](https://github.com/simonhuang1909/nlrp3-cns-generation/):** Ensure `data/seeds/top10_candidates.csv` and the pre-trained checkpoints (`checkpoints/bbb_gnn.pt`, `checkpoints/bbb_scaler.joblib`, `checkpoints/admet_oracles.joblib`) are in place (Already bundled in  this repository).
 * **RCSB PDB & TDC Datasets:** `7ALV.pdb`, `8RI2.cif`, and the TDC `hERG_Karim` dataset are downloaded automatically by the scripts when missing.
 * **AiZynthFinder Public Models (Phase 4):** Download the USPTO policies and ZINC stock into `data/aizynth_data/`:
   ```bash
