@@ -1,0 +1,31 @@
+# Fix for ModuleNotFoundError: No module named 'pkg_resources'
+setuptools<71.0.0
+
+# Core scientific stack
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+joblib>=1.3
+scikit-learn>=1.3
+
+# Cheminformatics & structural biology
+rdkit>=2023.9.1
+gemmi>=0.6.5
+meeko>=0.5.0
+vina>=1.2.5
+
+# Deep learning & ADMET oracles (Phase 2 & Phase 3c)
+torch>=2.1
+torch-geometric>=2.4
+PyTDC>=0.4.1
+
+# Automated retrosynthesis (Phase 4)
+aizynthfinder>=4.0
+
+# Plotting & figures (Phase 4/5 analysis)
+matplotlib>=3.8
+pillow>=10.0
+
+# Note: OpenBabel ('obabel' CLI) is a system dependency required by Phase 3
+# (install via `conda install -c conda-forge openbabel` or `apt install openbabel`).
+# Note: Phase 5 (OpenMM + OpenFF) is designed to run in notebooks/phase5_openmm_md.ipynb on Colab GPU.

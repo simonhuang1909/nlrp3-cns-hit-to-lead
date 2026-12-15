@@ -1,0 +1,40 @@
+# --- Python & Jupyter caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- OS / Editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+
+# --- Large downloadable public datasets & models (auto-downloaded by scripts) ---
+data/aizynth_data/*
+!data/aizynth_data/config.yml
+data/structures/
+data/tdc/
+
+# --- Heavy regenerable PDB protein-ligand complexes (~5-10 MB each) ---
+data/phase0_audit/complexes/
+data/phase3_docking/top10_complexes/
+
+# --- Optional: uncomment below if you also want to exclude raw docking poses ---
+# data/phase3_docking/poses_7ALV/
+# data/phase3_docking/poses_8RI2/
+
+# --- OpenMM heavy binary MD artifacts ---
+*.dcd
+*.xtc
+*.trr
+*.chk
+*system.xml
+*solvated_init.pdb
+
+# --- Model checkpoints (check sizes before pushing: GitHub limit is 100 MB) ---
+# herg_karim_oracle.joblib is auto-trained by phase3c_herg_consensus.py if absent
+checkpoints/herg_karim_oracle.joblib
+# Uncomment the next line if admet_oracles.joblib exceeds 50-100 MB:
+# checkpoints/admet_oracles.joblib

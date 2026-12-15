@@ -1,0 +1,10 @@
+candidate,n_heavy,n_polar,n_shared_rm5_polar,n_hydrophobic,rm5_overlap_pct,exit_vector_atom,dist_to_empty_subpocket_A,unoccupied_rm5_atoms,polar_residues,verdict
+Candidate #1,18,1,1,8,66.7,"N (#11, N)",4.2,7,ARG578,CHECK
+Candidate #2,16,2,2,7,55.6,"N (#5, N)",1.51,7,"ARG351, ARG578",GO
+Candidate #3,17,2,1,7,44.4,"O (#14, O)",3.16,8,"ARG578, TYR443",GO
+Candidate #4,15,1,1,5,44.4,"O (#13, O)",3.11,7,ARG578,CHECK
+Candidate #5,16,1,1,4,55.6,"C (#15, C)",2.81,15,ARG578,CHECK
+Candidate #6,18,3,1,7,44.4,"O (#15, O)",3.56,5,"ARG578, THR439, TYR443",GO
+Candidate #7,18,2,2,4,55.6,"C (#11, C)",2.78,3,"ALA228, ARG578",GO
+Candidate #8,17,1,1,6,66.7,"C (#15, C)",1.01,14,ARG578,CHECK
+Candidate #10,15,2,1,6,55.6,"C (#4, C)",2.7,15,"ARG578, TYR632",GO

@@ -1,0 +1,13 @@
+{
+  "grown_id": "C10_A3_eth_4_4_difluorocyclohexyl",
+  "sim_ns": 20.0,
+  "n_frames": 1000,
+  "prot_rmsd_mean_A": 2.285,
+  "prot_rmsd_std_A": 0.397,
+  "lig_rmsd_mean_A": 2.982,
+  "lig_rmsd_std_A": 1.239,
+  "lig_rmsd_last25pct_A": 4.607,
+  "arg578_min_dist_mean_A": 3.842,
+  "arg578_occ_3_5A_pct": 56.9,
+  "arg578_occ_4_0A_pct": 61.0
+}

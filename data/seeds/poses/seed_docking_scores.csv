@@ -1,0 +1,10 @@
+candidate,smiles,vina_kcal_mol,pose_path
+Candidate #1,Cc1cc(C)c(N[C@@H]2CCCN(C(C)C)C2)nn1,-6.938,data/seeds/poses/candidate_1.pdbqt
+Candidate #2,N#CCc1ccc(NC[C@@H]2CCCO2)nn1,-6.377,data/seeds/poses/candidate_2.pdbqt
+Candidate #3,N#CCc1cc(NC[C@H]2CCCCO2)ncn1,-6.899,data/seeds/poses/candidate_3.pdbqt
+Candidate #4,Cc1cc(NC[C@@H]2CCCO2)ncc1Cl,-6.305,data/seeds/poses/candidate_4.pdbqt
+Candidate #5,Fc1cnc(NC[C@@H]2CCCCO2)cc1F,-6.623,data/seeds/poses/candidate_5.pdbqt
+Candidate #6,N#CCc1cc(NCC[C@@H]2CCCCO2)ncn1,-6.99,data/seeds/poses/candidate_6.pdbqt
+Candidate #7,N#Cc1cc(NCC[C@H]2CCCCO2)ncc1F,-7.065,data/seeds/poses/candidate_7.pdbqt
+Candidate #8,Cc1cc(N[C@H]2CCCN(C(C)C)C2)nn1C,-6.086,data/seeds/poses/candidate_8.pdbqt
+Candidate #10,Cc1cnc(NC[C@H]2CCCCO2)nn1,-6.346,data/seeds/poses/candidate_10.pdbqt

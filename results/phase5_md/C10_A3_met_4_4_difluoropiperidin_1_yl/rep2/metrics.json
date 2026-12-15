@@ -1,0 +1,16 @@
+{
+  "grown_id": "C10_A3_met_4_4_difluoropiperidin_1_yl",
+  "replicate": 2,
+  "seed": 101,
+  "sim_ns": 50.0,
+  "elapsed_min": 277.76,
+  "n_frames": 2500,
+  "prot_rmsd_mean_A": 2.349,
+  "prot_rmsd_std_A": 0.281,
+  "lig_rmsd_mean_A": 2.238,
+  "lig_rmsd_std_A": 0.397,
+  "lig_rmsd_last25pct_A": 2.205,
+  "arg578_min_dist_mean_A": 2.929,
+  "arg578_occ_3_5A_pct": 100.0,
+  "arg578_occ_4_0A_pct": 100.0
+}
