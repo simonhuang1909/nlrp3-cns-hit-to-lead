@@ -10,13 +10,44 @@ Starting from these 9 clean fragment seeds, this workflow performs 3D anchoring 
 1. [Scientific Background](#scientific-background)
 2. [Lead Candidate Profile](#lead-candidate-profile)
 3. [Phase 0 — Seed Docking, 3D Anchoring & Exit-Vector Audit](#phase-0--seed-docking-3d-anchoring--exit-vector-audit)
-4. [Phase 1 — Fragment Growing & Library Enumeration](#phase-1--fragment-growing--library-enumeration)
+4. [Phase 1 — 3D-Guided Fragment Growing & Library Enumeration](#phase-1--3d-guided-fragment-growing--library-enumeration)
 5. [Phase 2 — CNS ADMET, MedChem & BBB Oracle Filtering](#phase-2--cns-admet-medchem--bbb-oracle-filtering)
-6. [Phase 3 — Ensemble Docking, ADME/Toxicity Audit & hERG Consensus](#phase-3--ensemble-docking-admettoxicity-audit--herg-consensus)
-7. [Phase 4 — Retrosynthetic Accessibility Screening](#phase-4--retrosynthetic-accessibility-screening)
+6. [Phase 3 — Ensemble Docking, ADME/Toxicity Audit & hERG Consensus](#phase-3--ensemble-docking-admetoxicity-audit--herg-consensus)
+7. [Phase 4 — Automated Retrosynthetic Accessibility Screening (AiZynthFinder)](#phase-4--automated-retrosynthetic-accessibility-screening-aizynthfinder)
 8. [Phase 5 — Explicit-Solvent Molecular Dynamics Validation (OpenMM)](#phase-5--explicit-solvent-molecular-dynamics-validation-openmm)
 9. [Synthetic Feasibility Audit & Literature-Anchored Route](#synthetic-feasibility-audit--literature-anchored-route)
 10. [Limitations, Roadmap & Reproducibility](#limitations-roadmap--reproducibility)
+
+---
+
+## Scientific Background
+
+The **NLRP3 inflammasome** is a cytosolic innate-immune sensor whose aberrant activation drives sterile inflammation across neurodegenerative, cardiovascular, and metabolic diseases. Small-molecule inhibition of the **NACHT domain allosteric pocket** locks NLRP3 in an inactive conformation, preventing oligomerization and downstream IL-1β/IL-18 maturation.
+
+In the co-crystal structure **PDB `7ALV`**, polar engagement of **`ARG578`** represents a conserved pharmacophoric anchor for potent NLRP3 inhibitors. The goal of this project is to design a synthetically tractable, drug-like, CNS-penetrant non-sulfonylurea scaffold that stably locks onto `ARG578` under explicit-solvent physiological conditions (310 K, 0.15 M NaCl).
+
+---
+
+## Lead Candidate Profile
+
+* **Candidate ID:** `C10_A3_met_4_4_difluoropiperidin_1_yl`
+* **Chemical Class:** 3,5,6-Trisubstituted 1,2,4-triazine (`(R)`-enantiomer)
+* **Canonical Isomeric SMILES:** `Cc1nnc(NC[C@H]2CCCCO2)nc1CN1CCC(F)(F)CC1`
+* **InChIKey:** `PIPZRCYJKGROCI-CYBMUJFWSA-N`
+* **Target & Anchor:** NLRP3 NACHT allosteric pocket (`7ALV`) — `ARG578` H-bond occupancy **99.5 ± 0.8%** (3 × 50 ns MD)
+
+| Physicochemical Property (RDKit) | Value | Drug-Likeness Benchmark |
+| :--- | :---: | :--- |
+| Molecular Formula | C₁₆H₂₅F₂N₅O | — |
+| Molecular Weight (MW) | **341.41 Da** *(exact: 341.2027 Da)* | ≤ 500 Da (Lipinski) |
+| Wildman–Crippen cLogP | **2.39** | ≤ 5.0 (optimal: 1–3) |
+| Topological Polar Surface Area (TPSA) | **63.17 Å²** | ≤ 140 Å² (CNS-compatible < 90 Å²) |
+| H-Bond Donors / Acceptors (HBD / HBA) | **1 / 6** | ≤ 5 / ≤ 10 (Lipinski) |
+| Rotatable Bonds | **5** | ≤ 10 (Veber) |
+| Fraction Csp³ (Fsp³) | **0.81** | ≥ 0.42 (high 3D saturation) |
+| Ring Count / Stereocenters | **3 / 1 (`R`)** | Single defined stereocenter |
+| Quantitative Estimate of Drug-likeness (QED) | **0.887** | High drug-likeness (> 0.67) |
+| Lipinski / Veber Violations | **0 / 0** | Full oral drug-likeness compliance |
 
 ## Phase 0 — Seed Docking, 3D Anchoring & Exit-Vector Audit
 
