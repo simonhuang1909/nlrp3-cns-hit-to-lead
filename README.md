@@ -150,7 +150,7 @@ Overall survivor profile: `MW = 333.0 ± 9.5 Da`, `cLogP = 3.07 ± 0.39`, `TPSA 
   * `C10_A3_eth_4_4_difluorocyclohexyl` — **Rank #30 / 91** (`CNS MPO = 5.216`, `QED = 0.887`, `SA = 3.372`, `P(BBB+) = 0.9941`, `Score = 0.8650`)
   * **`C10_A3_met_4_4_difluoropiperidin_1_yl`** — **Rank #33 / 91** (`CNS MPO = 5.137`, `QED = 0.887`, `SA = 3.280`, `P(BBB+) = 0.9928`, `Score = 0.8633`)
 
-  ## Phase 3 — Ensemble Docking, ADME/Toxicity Audit & hERG Consensus
+## Phase 3 — Ensemble Docking, ADME/Toxicity Audit & hERG Consensus
 
 The **91 CNS-compliant survivors** from Phase 2 were evaluated through a three-step structural and safety funnel: dual-conformation ensemble docking (`phase3_docking_3d.py`), multi-endpoint ADME/toxicity profiling (`phase3b_safety_audit.py`), and large-scale hERG consensus validation (`phase3c_herg_consensus.py`).
 
