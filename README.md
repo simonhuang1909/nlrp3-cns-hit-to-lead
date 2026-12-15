@@ -11,8 +11,8 @@ Starting from these 9 clean fragment seeds, this workflow performs 3D anchoring 
 2. [Lead Candidate Profile](#lead-candidate-profile)
 3. [Phase 0 — Seed Docking, 3D Anchoring & Exit-Vector Audit](#phase-0--seed-docking-3d-anchoring--exit-vector-audit)
 4. [Phase 1 — Fragment Growing & Library Enumeration](#phase-1--fragment-growing--library-enumeration)
-5. [Phase 2 — Physicochemical & ADMET Prioritization](#phase-3--physicochemical--admet-prioritization)
-6. [Phase 3 — Structure-Based Docking & Pose Filtering](#phase-2--structure-based-docking--pose-filtering)
+5. [Phase 2 — CNS ADMET, MedChem & BBB Oracle Filtering](#phase-2--cns-admet-medchem--bbb-oracle-filtering)
+6. [Phase 3 — Ensemble Docking, ADME/Toxicity Audit & hERG Consensus](#phase-3--ensemble-docking-admettoxicity-audit--herg-consensus)
 7. [Phase 4 — Retrosynthetic Accessibility Screening](#phase-4--retrosynthetic-accessibility-screening)
 8. [Phase 5 — Explicit-Solvent Molecular Dynamics Validation (OpenMM)](#phase-5--explicit-solvent-molecular-dynamics-validation-openmm)
 9. [Synthetic Feasibility Audit & Literature-Anchored Route](#synthetic-feasibility-audit--literature-anchored-route)
@@ -301,7 +301,7 @@ Python **3.10–3.12** and **OpenBabel** (`obabel` CLI, required for pH 7.4 rece
 
 ```bash
 # Clone the repository
-git clone [https://github.com/simonhuang1909/nlrp3-cns-hit-to-lead.git](https://github.com/simonhuang1909/nlrp3-cns-hit-to-lead.git)
+git clone https://github.com/simonhuang1909/nlrp3-cns-hit-to-lead.git
 cd nlrp3-cns-hit-to-lead
 
 # Create a Conda env and install dependencies
